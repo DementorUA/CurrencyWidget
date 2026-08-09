@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="CleanWinUIPublishIntermediates" AfterTargets="Publish" Condition="'$(MSBuildProjectName)' == 'CurrencyWidget.WinUI'">
+    <RemoveDir Directories="$(MSBuildThisFileDirectory)publish\build;$(MSBuildThisFileDirectory)publish\obj" />
+  </Target>
+</Project>

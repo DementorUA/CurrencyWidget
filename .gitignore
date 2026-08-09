@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+publish/
+.dotnet-sdk/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+
+# Logs and local runtime data
+*.log
+*.tmp
+settings.json
+settings.corrupt.*.json
+
+# OS files
+Thumbs.db
+Desktop.ini

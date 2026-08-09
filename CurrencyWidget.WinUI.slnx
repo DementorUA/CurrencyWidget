@@ -1,0 +1,9 @@
+<Solution>
+    <Folder Name="/tests/">
+        <Project Path="tests/CurrencyWidget.Tests/CurrencyWidget.Tests.csproj" />
+    </Folder>
+    <Project Path="CurrencyWidget.WinUI.csproj">
+        <Platform Solution="Debug|*" Project="x64" />
+        <Deploy />
+    </Project>
+</Solution>

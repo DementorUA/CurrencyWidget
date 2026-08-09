@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj\**;bin\**;publish\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'CurrencyWidget.WinUI'">
+    <BaseIntermediateOutputPath>obj\CurrencyWidget.WinUI\</BaseIntermediateOutputPath>
+    <BaseOutputPath>bin\CurrencyWidget.WinUI\</BaseOutputPath>
+    <PublishDir>$(MSBuildThisFileDirectory)publish\</PublishDir>
+    <PublishTrimmed>false</PublishTrimmed>
+  </PropertyGroup>
+</Project>

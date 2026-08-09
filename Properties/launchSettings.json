@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CurrencyWidget.WinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "CurrencyWidget.WinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
